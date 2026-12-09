@@ -28,7 +28,7 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 private val Ink = Color(0xFF101114)
 private val Panel = Color(0xFF1B1D22)
 private val Panel2 = Color(0xFF24272E)
-private val Gold = Color(0xFFD6AD63)
+private val Gold = Color(0xFFFF7A1A)
 private val Muted = Color(0xFF9A9DA5)
 private val Green = Color(0xFF56C596)
 private val Red = Color(0xFFE47777)
